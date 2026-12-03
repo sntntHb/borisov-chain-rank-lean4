@@ -21,7 +21,7 @@ We resolve in the negative A.~A.~Borisov's open problem from Section~3 of \emph{
 \[
 S \;=\; \langle a, t, s \mid s t a = a,\; s t t = t,\; s a = s,\; a t = t \rangle.
 \]
-The associated string-rewriting system is confluent and terminating, yielding canonical normal forms $t^p a^q u$ with $p,q \ge 0$, $u \in \{s, st\}^*$, and $p+q+|u|>0$. Using the integer homomorphism $d(t^p a^q u) = \#_s(u) - p$, we prove that $S$ contains no idempotents, while the elements $a_k = t^k a s^k$ ($k \ge 0$) form an infinite strictly descending chain $a_0 > a_1 > a_2 > \cdots$ under the natural semigroup order $x < y \iff x = xy = yx$ and $x \neq y$. All proofs are formally verified in pure Lean~4.36.0 core (\texttt{BorisovChainRank.lean}) with zero external imports, zero \texttt{sorry}, and standard axioms only.
+The associated string-rewriting system is confluent and terminating, yielding canonical normal forms $t^p a^q u$ with $p,q \ge 0$, $u \in \{s, st\}^*$, and $p+q+|u|>0$. Using the integer homomorphism $d(t^p a^q u) = \#_s(u) - p$, we prove that $S$ contains no idempotents, while the elements $a_k = t^k a s^k$ ($k \ge 0$) form an infinite strictly descending chain $a_0 > a_1 > a_2 > \cdots$ under the natural semigroup order $x < y \iff x = xy = yx$ and $x \neq y$. All proofs are formally verified in pure Lean~4.36.0 core (\texttt{BorisovChainRank.lean}) with zero external imports, complete proofs with no placeholders, and standard axioms only.
 \end{abstract}
 
 \section{Introduction}
@@ -85,7 +85,7 @@ Hence $a_{k+1} < a_k$ for all $k \ge 0$. By transitivity, $a_j < a_i$ whenever $
 \end{proof}
 
 \section{Formal Verification}
-The entire proof---including associativity, 3-generation, universal property, idempotent-freeness, and unbounded chain length---is formalized in \texttt{BorisovChainRank.lean} in pure Lean~4.36.0 core with zero external imports, zero \texttt{sorry}, zero \texttt{native\_decide}, and only the standard axioms \texttt{[propext, Classical.choice, Quot.sound]}.
+The entire proof---including associativity, 3-generation, universal property, idempotent-freeness, and unbounded chain length---is formalized in \texttt{BorisovChainRank.lean} in pure Lean~4.36.0 core with zero external imports, complete kernel-checked proofs with no placeholders or compiled-evaluation shortcuts, and only the standard axioms \texttt{[propext, Classical.choice, Quot.sound]}.
 
 \begin{thebibliography}{9}
 \bibitem{lyapin2026}

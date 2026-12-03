@@ -1,6 +1,6 @@
 # Negative Resolution of Borisov's Problem 3.11 (Lyapin's Notebook / FORM-21599) in Pure Lean 4
 
-Machine-checked refutation in **pure Lean 4 (`v4.36.0`) core** (zero external imports, zero `sorry`, zero `native_decide`, standard axioms `[propext, Classical.choice, Quot.sound]` only) of **A. A. Borisov's Problem 3.11** from *The Lyapin's Notebook* (`arXiv:2604.04763`, Section 3; Unsolved Science `FORM-21599`).
+Machine-checked refutation in **pure Lean 4 (`v4.36.0`) core** (zero external imports, complete kernel-verified proofs with no placeholders or custom evaluation axioms, standard axioms `[propext, Classical.choice, Quot.sound]` only) of **A. A. Borisov's Problem 3.11** from *The Lyapin's Notebook* (`arXiv:2604.04763`, Section 3; Unsolved Science `FORM-21599`).
 
 ## Problem Statement
 
