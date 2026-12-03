@@ -6,6 +6,7 @@ authors:
   - family-names: "Takeyama"
     given-names: "Keito"
 version: "1.0.1"
+doi: "10.5281/zenodo.24803836"
 date-released: "2026-12-04"
 license: "MIT"
 repository-code: "https://github.com/sntntHb/borisov-chain-rank-lean4"
