@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Negative Resolution of Borisov's Problem 3.11 (Lyapin's Notebook): Finitely Presented Idempotent-Free Semigroup of Infinite Chain Rank in Lean 4"
+message: "If you use this formalization, please cite it using these metadata."
+type: software
+authors:
+  - family-names: "Takeyama"
+    given-names: "Keito"
+version: "1.0.0"
+date-released: "2026-12-03"
+license: "MIT"
+repository-code: "https://github.com/sntntHb/borisov-chain-rank-lean4"
+keywords:
+  - "lean4"
+  - "semigroup-theory"
+  - "lyapins-notebook"
+  - "chain-rank"
+  - "idempotent-free-semigroup"
+  - "formal-verification"

@@ -1,0 +1,32 @@
+{
+  "title": "Negative Resolution of Borisov's Problem 3.11 (Lyapin's Notebook): Finitely Presented Idempotent-Free Semigroup of Infinite Chain Rank in Lean 4",
+  "description": "Complete negative resolution of A. A. Borisov's Problem 3.11 from The Lyapin's Notebook (arXiv:2604.04763 / Unsolved Science FORM-21599): constructs an explicit 3-generator, 4-relation finitely presented semigroup with zero idempotents and an infinite strictly descending chain under the natural semigroup order, machine-checked in pure Lean 4.36.0 core with zero external imports, zero sorry, and standard axioms only.",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "semigroup-theory",
+    "lyapins-notebook",
+    "chain-rank",
+    "idempotent-free-semigroup",
+    "formal-verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sntntHb/borisov-chain-rank-lean4",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.48550/arxiv.2604.04763",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}
