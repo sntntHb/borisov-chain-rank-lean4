@@ -1,5 +1,6 @@
 # Negative Resolution of Borisov's Problem 3.11 (Lyapin's Notebook / FORM-21599) in Pure Lean 4
 
+[![Verify Lean 4](https://github.com/sntntHb/borisov-chain-rank-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/borisov-chain-rank-lean4/actions/workflows/verify.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24803836.svg)](https://doi.org/10.5281/zenodo.24803836)
 
 Machine-checked refutation in **pure Lean 4 (`v4.36.0`) core** (zero external imports, complete kernel-verified proofs with no placeholders or custom evaluation axioms, standard axioms `[propext, Classical.choice, Quot.sound]` only) of **A. A. Borisov's Problem 3.11** from *The Lyapin's Notebook* (`arXiv:2604.04763`, Section 3; Unsolved Science `FORM-21599`).
